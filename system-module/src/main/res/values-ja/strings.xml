@@ -349,6 +349,8 @@
     <string name="waiting_for_response">応答待ち</string>
     <string name="waiting_for_scoped_processes">対象プロセスの応答待ち</string>
     <string name="waiting_for_to_exit">%1$s の終了待ち</string>
+    <string name="widget_battery_description">左イヤホン、右イヤホン、充電ケースのバッテリー残量をホーム画面に表示します。</string>
+    <string name="widget_battery_label">イヤホンバッテリー</string>
     <string name="xposed_description">他社製イヤホンを Xiaomi HyperOS と MiLink に連携させます。</string>
     <string name="yield_control_at_runtime">メーカーのアプリを優先</string>
     <string name="yield_control_to">制御を %1$s に移行</string>

@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="widget_surface">#FFFFFFFF</color>
+    <color name="widget_stroke">#14000000</color>
+    <color name="widget_text_primary">#FF1C1C1E</color>
+    <color name="widget_text_secondary">#FF8E8E93</color>
+    <color name="widget_icon_primary">#FF1C1C1E</color>
+    <color name="widget_icon_muted">#FFAEAEB2</color>
+    <color name="widget_charging_green">#FF34C759</color>
+    <color name="widget_status_disconnected">#FFAEAEB2</color>
 </resources>

@@ -349,6 +349,8 @@
     <string name="waiting_for_response">等待响应</string>
     <string name="waiting_for_scoped_processes">等待作用域响应</string>
     <string name="waiting_for_to_exit">等待 %1$s 退出</string>
+    <string name="widget_battery_description">在桌面显示左耳、右耳和充电盒电量。</string>
+    <string name="widget_battery_label">耳机电量</string>
     <string name="xposed_description">将第三方耳机接入小米 HyperOS 和 MiLink。</string>
     <string name="yield_control_at_runtime">运行时退避</string>
     <string name="yield_control_to">向 %1$s 让出控制</string>

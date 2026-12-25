@@ -349,7 +349,9 @@
     <string name="waiting_for_response">응답 대기</string>
     <string name="waiting_for_scoped_processes">적용 대상 응답 대기</string>
     <string name="waiting_for_to_exit">%1$s 종료 대기</string>
-    <string name="xposed_description">타사 이어폰을 Xiaomi HyperOS 및 MiLink에 연동합니다.</string>
+    <string name="widget_battery_description">홈 화면에 왼쪽 이어버드, 오른쪽 이어버드, 충전 케이스 배터리를 표시합니다.</string>
+    <string name="widget_battery_label">이어폰 배터리</string>
+    <string name="xposed_description">타사 이어폰을 Xiaomi HyperOS 및 MiLink에 연동합니다。</string>
     <string name="yield_control_at_runtime">실행 중 제어권 양보</string>
     <string name="yield_control_to">%1$s에 제어권 양보</string>
     <string name="yield_summary">제조사 제어 앱 실행 중 전용 제어 채널을 자동으로 양보합니다. 해당 적용 대상이 필요합니다.</string>

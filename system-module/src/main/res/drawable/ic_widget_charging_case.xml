@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Charging case silhouette with lid seam and status LED -->
+    <path
+        android:fillColor="@color/widget_icon_primary"
+        android:pathData="M6.5,4.2h11.0c2.2,0 3.8,1.5 3.8,3.6v1.1H2.7V7.8C2.7,5.7 4.3,4.2 6.5,4.2zM2.7,10.4h18.6v5.8c0,2.2 -1.6,3.8 -3.8,3.8H6.5c-2.2,0 -3.8,-1.6 -3.8,-3.8V10.4zM12,13.0c-0.72,0 -1.3,0.58 -1.3,1.3s0.58,1.3 1.3,1.3s1.3,-0.58 1.3,-1.3S12.72,13.0 12,13.0z" />
+</vector>
