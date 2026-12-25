@@ -8,6 +8,8 @@
     <string name="both_ears">왼쪽 및 오른쪽</string>
     <string name="call_controls">통화 제어</string>
     <string name="current_spotify_external_setting">현재: Spotify (외부 설정)</string>
+    <string name="dolby_audio">Dolby Audio</string>
+    <string name="dolby_audio_on">켜기</string>
     <string name="double_tap">두 번 누르기</string>
     <string name="edge_double_tap_volume">이어폰 가장자리를 두 번 눌러 음량 조절</string>
     <string name="enable_touch_and_hold">길게 누르기 활성화</string>

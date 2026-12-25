@@ -197,6 +197,7 @@
     <string name="none">없음</string>
     <string name="none_four_sound_effect_levels">없음 (음향 효과 4단계)</string>
     <string name="none_game_mode_supported">없음, 게임 모드 지원</string>
+    <string name="none_spatial_audio_supported">없음, 공간 음향 지원</string>
     <string name="not_available_for_this_connection">이번 연결에서 제공되지 않음</string>
     <string name="not_confirmed_yet">아직 확인되지 않음</string>
     <string name="not_connected">연결 안 됨</string>
@@ -220,6 +221,7 @@
     <string name="other_qcy_headsets">이름이 QCY / Crossky 규칙에 맞는 기타 이어폰</string>
     <string name="other_roseselsa_rose_headsets">기타 ROSESELSA / ROSE 이어폰</string>
     <string name="other_sennheiser_headsets">기타 Sennheiser 이어폰</string>
+    <string name="other_shokz_headsets">기타 Shokz 이어폰</string>
     <string name="other_sony_noise_canceling_products">기타 Sony 노이즈 캔슬링 제품군</string>
     <string name="other_sony_standard_headsets">기타 Sony 일반 이어폰</string>
     <string name="other_starring_headsets">기타 StarRing 이어폰</string>
@@ -280,6 +282,7 @@
     <string name="current_choice">선택됨</string>
     <string name="send_command">%1$s 명령 전송</string>
     <string name="sennheiser">Sennheiser</string>
+    <string name="shokz">Shokz</string>
     <string name="separate_earbuds">분리형 이어폰</string>
     <string name="session_token">세션 토큰</string>
     <string name="settings">설정</string>

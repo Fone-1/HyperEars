@@ -15,6 +15,22 @@
     {
       "file": "../system-module/src/main/res/drawable-nodpi/headset_generic_case.png",
       "prompt": "Use case: product-mockup. Asset type: production native Android headset battery dialog illustration, used small and large on both light and dark backgrounds. Primary request: Exactly one generic true wireless earbud charging case, closed lid, a low rounded horizontal pill-shaped body with a fine lid seam, front three-quarter view, no earbuds visible, no branding. Style: refined minimal 3D industrial product illustration, restrained realistic matte pearl-grey polymer, subtle soft silver highlights, neutral dark grey interior details, clean crisp edges, no exaggerated gloss. Transparent background with genuine alpha, no ground plane, no backdrop, no text, no logo, no trademark, no watermark, no decorative elements. Square canvas, entire object visible, centered, occupy about 70 percent of the canvas, generous even transparent margins. Soft studio lighting from top left, dark enough silhouette to be legible on white and light enough on charcoal. This is an original generic headphone resource for HyperEars; do not copy any specific commercial product."
+    },
+    {
+      "file": "../system-module/src/main/res/drawable-nodpi/headset_shokz_openfit_2_plus_earbuds.png",
+      "prompt": "Balanced centered pair of open-ear ear-hook true wireless earbuds (matte pearl silver-grey silicone hooks with brushed silver accent bands and rounded counterweight tails), diagonal-symmetric pair on pure solid white background, matted to genuine 1024x1024 RGBA transparent PNG via border-connected flood-fill and anti-aliased edge un-premultiplication. No text, no logo, no trademark, no watermark, no charging case, no cast shadow."
+    },
+    {
+      "file": "../system-module/src/main/res/drawable-nodpi/headset_shokz_openfit_2_plus_case.png",
+      "prompt": "Closed open-ear wireless earbud charging case, flat rounded-square squircle pebble silhouette in matte pearl silver-grey polymer, crisp horizontal lid seam, tiny neutral recessed front dot, gentle front three-quarter view on pure solid white background, matted to genuine 1024x1024 RGBA transparent PNG via border-connected flood-fill and anti-aliased edge un-premultiplication. No earbuds visible, no text, no logo, no trademark, no watermark, no cast shadow."
+    },
+    {
+      "file": "../system-module/src/main/res/drawable-nodpi/headset_sennheiser_momentum_tw_5_earbuds.png",
+      "prompt": "Balanced centered pair of compact stemless fin-less true wireless in-ear earbuds in warm Cream / champagne-ivory colorway (smooth rounded triangular-oval satin metallic champagne-cream faceplates, matte warm cream-ivory inner housings, matching cream silicone ear tips, subtle neutral grey acoustic mesh details) on pure flat solid white background, matted to genuine 1024x1024 RGBA transparent PNG via border-connected flood-fill and anti-aliased edge un-premultiplication. No charging case, no text, no logo, no trademark, no watermark, no cast shadow."
+    },
+    {
+      "file": "../system-module/src/main/res/drawable-nodpi/headset_sennheiser_momentum_tw_5_case.png",
+      "prompt": "Closed compact pocket-friendly horizontal rounded-rectangular wireless earbud charging case in smooth matte-satin warm Cream / champagne-ivory hard-shell polymer (no fabric), crisp fine horizontal lid seam, tiny recessed neutral grey front status LED dot, gentle front three-quarter view on pure flat solid white background, matted to genuine 1024x1024 RGBA transparent PNG via border-connected flood-fill and anti-aliased edge un-premultiplication. No earbuds visible, no text, no logo, no trademark, no watermark, no cast shadow."
     }
   ]
 }

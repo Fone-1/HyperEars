@@ -8,6 +8,8 @@
     <string name="both_ears">左右</string>
     <string name="call_controls">通話の操作</string>
     <string name="current_spotify_external_setting">現在の設定：Spotify（外部で設定）</string>
+    <string name="dolby_audio">Dolby Audio</string>
+    <string name="dolby_audio_on">オン</string>
     <string name="double_tap">ダブルタップ</string>
     <string name="edge_double_tap_volume">イヤホンの端をダブルタップして音量を調整</string>
     <string name="enable_touch_and_hold">長押しを有効にする</string>

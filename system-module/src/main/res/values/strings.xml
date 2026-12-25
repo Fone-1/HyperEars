@@ -199,6 +199,7 @@
     <string name="none">None</string>
     <string name="none_four_sound_effect_levels">None (four sound effect levels)</string>
     <string name="none_game_mode_supported">None, game mode supported</string>
+    <string name="none_spatial_audio_supported">None, spatial audio supported</string>
     <string name="not_available_for_this_connection">Not available for this connection</string>
     <string name="not_confirmed_yet">Not confirmed yet</string>
     <string name="not_connected">Not connected</string>
@@ -222,6 +223,7 @@
     <string name="other_qcy_headsets">Other headsets matching QCY / Crossky naming rules</string>
     <string name="other_roseselsa_rose_headsets">Other ROSESELSA / ROSE headsets</string>
     <string name="other_sennheiser_headsets">Other Sennheiser headsets</string>
+    <string name="other_shokz_headsets">Other Shokz headsets</string>
     <string name="other_sony_noise_canceling_products">Other Sony noise-canceling products</string>
     <string name="other_sony_standard_headsets">Other Sony standard headsets</string>
     <string name="other_starring_headsets">Other StarRing headsets</string>
@@ -282,6 +284,7 @@
     <string name="current_choice">Selected</string>
     <string name="send_command">Send %1$s command</string>
     <string name="sennheiser">Sennheiser</string>
+    <string name="shokz">Shokz</string>
     <string name="separate_earbuds">Separate earbuds</string>
     <string name="session_token">Session token</string>
     <string name="settings">Settings</string>

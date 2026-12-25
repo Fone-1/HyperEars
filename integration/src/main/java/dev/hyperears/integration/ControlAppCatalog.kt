@@ -92,6 +92,11 @@ object ControlAppCatalog {
         displayName = "Sennheiser Smart Control",
     )
 
+    val shokz = ControlAppSpec(
+        packageName = "cn.com.aftershokz.app",
+        displayName = "Shokz",
+    )
+
     val huaweiSmartAudio = ControlAppSpec(
         packageName = "com.huawei.smartaudio",
         displayName = "智慧音频",
@@ -189,6 +194,7 @@ object ControlAppCatalog {
         qcyChina,
         technicsAudioConnect,
         sennheiserSmartControl,
+        shokz,
         huaweiSmartAudio,
         huaweiAiLife,
         moondrop,

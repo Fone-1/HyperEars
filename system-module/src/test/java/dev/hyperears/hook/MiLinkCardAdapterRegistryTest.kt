@@ -16,6 +16,7 @@ import dev.hyperears.integration.ProtocolHandshakeState
 import dev.hyperears.integration.RoseBudsFeelMk2Adapter
 import dev.hyperears.integration.RoseEarfreeI5Adapter
 import dev.hyperears.integration.SennheiserEarbudAdapter
+import dev.hyperears.integration.ShokzOpenFit2PlusAdapter
 import dev.hyperears.integration.StarRingUltraAdapter
 import dev.hyperears.integration.SystemProfileState
 import dev.hyperears.integration.SonyMiLinkPresentationIds
@@ -123,6 +124,11 @@ class MiLinkCardAdapterRegistryTest {
             ),
         )
         assertTrue(SennheiserMomentumTw5MiLinkCardAdapter.hidesVolumeControl)
+        assertSame(
+            ShokzOpenFit2PlusMiLinkCardAdapter,
+            MiLinkCardAdapterRegistry.resolve(ShokzOpenFit2PlusAdapter.PRESENTATION_ID),
+        )
+        assertTrue(ShokzOpenFit2PlusMiLinkCardAdapter.hidesVolumeControl)
         assertNull(
             MiLinkCardAdapterRegistry.resolve(
                 MiLinkCardPresentationId("unknown-model"),

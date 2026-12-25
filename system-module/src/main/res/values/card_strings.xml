@@ -8,6 +8,8 @@
     <string name="both_ears">Both ears</string>
     <string name="call_controls">Call controls</string>
     <string name="current_spotify_external_setting">Current: Spotify (external setting)</string>
+    <string name="dolby_audio">Dolby Audio</string>
+    <string name="dolby_audio_on">On</string>
     <string name="double_tap">Double tap</string>
     <string name="edge_double_tap_volume">Double tap the earbud edge to adjust volume</string>
     <string name="enable_touch_and_hold">Enable touch and hold</string>

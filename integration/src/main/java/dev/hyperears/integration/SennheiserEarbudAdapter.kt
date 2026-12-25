@@ -23,6 +23,10 @@ open class SennheiserEarbudAdapter : StandardEarbudAdapter() {
         const val ID = "sennheiser-family"
         const val MOMENTUM_4_PRESENTATION_ID = "sennheiser-momentum-4"
         const val MOMENTUM_TW_5_PRESENTATION_ID = "sennheiser-momentum-tw-5"
+        val MOMENTUM_TW_5_ARTWORK = HeadsetArtwork(
+            headset = HeadsetArtworkId("headset_sennheiser_momentum_tw_5_earbuds"),
+            chargingCase = HeadsetArtworkId("headset_sennheiser_momentum_tw_5_case"),
+        )
 
         internal val definition = AdapterDefinition(
             ID, "Sennheiser headset", AdapterResolution.FAMILY_MATCH, ::SennheiserEarbudAdapter,
@@ -64,6 +68,7 @@ internal data class SennheiserAdapterConfig(
     val supportsAntiWind: Boolean,
     val supportsTwsBattery: Boolean = false,
     val supportsSpatialAudio: Boolean = false,
+    val artwork: HeadsetArtwork? = null,
     val miLinkPresentationId: MiLinkCardPresentationId? = null,
     val resolution: AdapterResolution = AdapterResolution.EXACT_MATCH,
 )
@@ -81,6 +86,8 @@ open class SennheiserProtocolFamilyAdapter internal constructor(
     final override val id: String = configuration.id
     final override val displayName: String = configuration.displayName
     final override val formFactor: HeadsetFormFactor = configuration.formFactor
+    final override val artwork: HeadsetArtwork
+        get() = configuration.artwork ?: super.artwork
     final override val resolution: AdapterResolution = configuration.resolution
     final override val privateProtocolRequired: Boolean = true
     final override val transportReadiness: TransportReadiness =
@@ -197,6 +204,7 @@ object SennheiserAdapterRegistry {
             supportsAntiWind = false,
             supportsTwsBattery = true,
             supportsSpatialAudio = true,
+            artwork = SennheiserEarbudAdapter.MOMENTUM_TW_5_ARTWORK,
             miLinkPresentationId = MiLinkCardPresentationId(
                 SennheiserEarbudAdapter.MOMENTUM_TW_5_PRESENTATION_ID,
             ),

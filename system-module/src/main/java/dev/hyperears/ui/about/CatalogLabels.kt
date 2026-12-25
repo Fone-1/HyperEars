@@ -33,6 +33,7 @@ internal fun catalogLabel(key: String): Int = when (key) {
     "none" -> R.string.none
     "none_four_sound_effect_levels" -> R.string.none_four_sound_effect_levels
     "none_game_mode_supported" -> R.string.none_game_mode_supported
+    "none_spatial_audio_supported" -> R.string.none_spatial_audio_supported
     "off_ambient" -> R.string.off_ambient
     "oneplus" -> R.string.oneplus
     "oneplus_buds_family" -> R.string.oneplus_buds_family
@@ -45,6 +46,7 @@ internal fun catalogLabel(key: String): Int = when (key) {
     "other_qcy_headsets" -> R.string.other_qcy_headsets
     "other_roseselsa_rose_headsets" -> R.string.other_roseselsa_rose_headsets
     "other_sennheiser_headsets" -> R.string.other_sennheiser_headsets
+    "other_shokz_headsets" -> R.string.other_shokz_headsets
     "other_sony_noise_canceling_products" -> R.string.other_sony_noise_canceling_products
     "other_sony_standard_headsets" -> R.string.other_sony_standard_headsets
     "other_starring_headsets" -> R.string.other_starring_headsets
@@ -55,6 +57,7 @@ internal fun catalogLabel(key: String): Int = when (key) {
     "rose_ceramics_x" -> R.string.rose_ceramics_x
     "roseselsa" -> R.string.roseselsa
     "sennheiser" -> R.string.sennheiser
+    "shokz" -> R.string.shokz
     "sony_protocol_family" -> R.string.sony_protocol_family
     "standard_a2dp_hfp_headset" -> R.string.standard_a2dp_hfp_headset
     "starring" -> R.string.starring

@@ -197,6 +197,7 @@
     <string name="none">なし</string>
     <string name="none_four_sound_effect_levels">なし（音質設定 4 種類）</string>
     <string name="none_game_mode_supported">なし（ゲームモード対応）</string>
+    <string name="none_spatial_audio_supported">なし（空間オーディオ対応）</string>
     <string name="not_available_for_this_connection">今回は利用できません</string>
     <string name="not_confirmed_yet">未確認</string>
     <string name="not_connected">未接続</string>
@@ -220,6 +221,7 @@
     <string name="other_qcy_headsets">その他の QCY / Crossky の命名規則に合う機種</string>
     <string name="other_roseselsa_rose_headsets">その他の ROSESELSA / ROSE 製品</string>
     <string name="other_sennheiser_headsets">その他の Sennheiser 製品</string>
+    <string name="other_shokz_headsets">その他の Shokz 製品</string>
     <string name="other_sony_noise_canceling_products">その他の Sony ノイズキャンセリング対応シリーズ</string>
     <string name="other_sony_standard_headsets">その他の Sony 標準機種</string>
     <string name="other_starring_headsets">その他の StarRing / 籁特易耳製品</string>
@@ -280,6 +282,7 @@
     <string name="current_choice">選択中</string>
     <string name="send_command">「%1$s」のコマンドを送信</string>
     <string name="sennheiser">Sennheiser / 森海塞尔</string>
+    <string name="shokz">Shokz</string>
     <string name="separate_earbuds">完全ワイヤレス</string>
     <string name="session_token">セッショントークン</string>
     <string name="settings">設定</string>

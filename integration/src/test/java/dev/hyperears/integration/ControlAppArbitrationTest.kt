@@ -68,6 +68,14 @@ class ControlAppArbitrationTest {
             listOf(ControlAppCatalog.moondrop),
             MoondropMirageAdapter().controlApps,
         )
+        assertEquals(
+            listOf(ControlAppCatalog.shokz),
+            ShokzOpenFit2PlusAdapter().controlApps,
+        )
+        assertEquals(
+            listOf(ControlAppCatalog.shokz),
+            ShokzEarbudAdapter().controlApps,
+        )
         assertTrue(StandardEarbudAdapter().controlApps.isEmpty())
     }
 

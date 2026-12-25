@@ -8,6 +8,8 @@
     <string name="both_ears">左右耳</string>
     <string name="call_controls">通話控制</string>
     <string name="current_spotify_external_setting">當前：Spotify（外部設定）</string>
+    <string name="dolby_audio">杜比音效</string>
+    <string name="dolby_audio_on">開啟</string>
     <string name="double_tap">點兩下</string>
     <string name="edge_double_tap_volume">點兩下耳機邊緣調節音量</string>
     <string name="enable_touch_and_hold">啟用長按</string>

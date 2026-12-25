@@ -92,6 +92,7 @@ internal object MiLinkCardAdapterRegistry {
         SamsungBuds2ProMiLinkCardAdapter,
         SennheiserMomentum4MiLinkCardAdapter,
         SennheiserMomentumTw5MiLinkCardAdapter,
+        ShokzOpenFit2PlusMiLinkCardAdapter,
         DailingT3CardAdapter,
     )
     private val byId = adapters.associateBy(MiLinkCardAdapter::presentationId)

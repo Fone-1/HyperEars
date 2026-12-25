@@ -19,6 +19,8 @@ sennheiser-momentum-tw-5	@sennheiser	MOMENTUM TW 5	MOMENTUM True Wireless 5|MTW5
 sennheiser-accentum-tws	@sennheiser	ACCENTUM True Wireless	-	sennheiser-accentum-tws	TWS	REFERENCE_PROTOCOL	DEVICE	noise_cancellation_off_ambient	sennheiser-gaia-protocol.md
 sennheiser-accentum	@sennheiser	ACCENTUM	-	sennheiser-accentum	HEADPHONES	REFERENCE_PROTOCOL	DEVICE	noise_cancellation_off_ambient	sennheiser-gaia-protocol.md
 sennheiser-family	@sennheiser	@other_sennheiser_headsets	-	sennheiser-family	MIXED	STANDARD_FALLBACK	SYSTEM	none	sennheiser-gaia-protocol.md
+shokz-openfit-2-plus	@shokz	OpenFit 2+	OpenFit 2+ by Shokz|OpenFit 2 Plus|韶音	shokz-openfit-2-plus	TWS	VERIFIED	COMPONENT	none_spatial_audio_supported	shokz-openfit-protocol.md
+shokz-family	@shokz	@other_shokz_headsets	AfterShokz|韶音	shokz-family	MIXED	STANDARD_FALLBACK	SYSTEM	none	shokz-openfit-protocol.md
 bose-quietcomfort-headphones-4075	Bose	QuietComfort Headphones	QC Headphones|QC 4075	bose-quietcomfort-headphones-4075	HEADPHONES	VERIFIED	DEVICE	modes_anc_ambient_wind	bose-bmap-protocol.md
 bose-quietcomfort-35-400c	Bose	QuietComfort 35 / 35 II	QC35|QC35 II|Bose QuietComfort 35|Bose QuietComfort 35 II	bose-quietcomfort-35-400c,bose-quietcomfort-35-ii-4020	HEADPHONES	PUBLIC_IMPLEMENTATION	DEVICE	modes_anc_off_wind	bose-bmap-protocol.md
 bose-nc-headphones-700-4024	Bose	Noise Cancelling Headphones 700	NC700	bose-nc-headphones-700-4024	HEADPHONES	PUBLIC_IMPLEMENTATION	DEVICE	noise_cancellation_off_ambient	bose-bmap-protocol.md

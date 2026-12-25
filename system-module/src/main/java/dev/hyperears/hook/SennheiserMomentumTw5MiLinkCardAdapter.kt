@@ -5,6 +5,7 @@ import androidx.core.view.isGone
 import dev.hyperears.integration.EarbudState
 import dev.hyperears.integration.MiLinkCardPresentationId
 import dev.hyperears.integration.SennheiserEarbudAdapter
+import java.lang.ref.WeakReference
 import java.util.WeakHashMap
 
 /** Tracks and toggles MiLink's native volume slider section with clean restoration. */
@@ -33,7 +34,12 @@ internal object MiLinkVolumeSectionVisibility {
     }
 }
 
-/** Hides the native volume slider row on the MOMENTUM TW 5 MiLink card. */
+/**
+ * Customizes MiLink's native headset card for Sennheiser MOMENTUM TW 5:
+ * - hides the native volume slider row and contracts portrait card height via [hidesVolumeControl];
+ * - applies the bundled MOMENTUM TW 5 earbud illustration to `device_item`, restoring the host
+ *   drawable on unbind.
+ */
 internal object SennheiserMomentumTw5MiLinkCardAdapter : MiLinkCardAdapter {
     override val presentationId = MiLinkCardPresentationId(
         SennheiserEarbudAdapter.MOMENTUM_TW_5_PRESENTATION_ID,
@@ -45,20 +51,30 @@ internal object SennheiserMomentumTw5MiLinkCardAdapter : MiLinkCardAdapter {
         address: String,
         environment: MiLinkCardEnvironment,
     ): MiLinkCardBinding {
-        if (MiLinkVolumeSectionVisibility.hide(root)) {
-            environment.onVolumeVisibilityChanged(root)
+        val rootRef = WeakReference(root)
+        val heroArtwork = MiLinkCardHeroArtwork.attach(
+            root,
+            SennheiserEarbudAdapter.MOMENTUM_TW_5_ARTWORK.headset,
+        )
+        fun apply() {
+            val view = rootRef.get() ?: return
+            if (MiLinkVolumeSectionVisibility.hide(view)) {
+                environment.onVolumeVisibilityChanged(view)
+            }
+            heroArtwork.apply()
         }
+        apply()
         return object : MiLinkCardBinding {
             override fun render(state: EarbudState) {
-                if (MiLinkVolumeSectionVisibility.hide(root)) {
-                    environment.onVolumeVisibilityChanged(root)
-                }
+                apply()
             }
 
             override fun unbind() {
-                if (MiLinkVolumeSectionVisibility.restore(root)) {
-                    environment.onVolumeVisibilityChanged(root)
+                val view = rootRef.get()
+                if (view != null && MiLinkVolumeSectionVisibility.restore(view)) {
+                    environment.onVolumeVisibilityChanged(view)
                 }
+                heroArtwork.restore()
             }
         }
     }

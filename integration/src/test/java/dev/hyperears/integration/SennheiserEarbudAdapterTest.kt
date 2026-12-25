@@ -891,6 +891,31 @@ class SennheiserEarbudAdapterTest {
         assertNull(viaNoise.snapshot().presentationId)
     }
 
+    @Test
+    fun momentumTw5DeclaresBundledArtworkWhileOtherSennheiserModelsKeepDefaults() {
+        val mtw5 = resolve("MOMENTUM TW 5")
+        assertEquals(SennheiserEarbudAdapter.MOMENTUM_TW_5_ARTWORK, mtw5.artwork)
+        assertEquals(
+            "headset_sennheiser_momentum_tw_5_earbuds",
+            mtw5.artwork.headset.value,
+        )
+        assertEquals(
+            "headset_sennheiser_momentum_tw_5_case",
+            mtw5.artwork.chargingCase?.value,
+        )
+        assertEquals(mtw5.artwork, mtw5.snapshot().artwork)
+        assertEquals(
+            mtw5.artwork,
+            HeadsetArtworkTransport.decode(HeadsetArtworkTransport.encode(mtw5.snapshot().artwork)),
+        )
+        assertFalse(mtw5.snapshot().capabilities.noiseControl)
+        assertFalse(mtw5.snapshot().capabilities.spatialAudio)
+
+        assertEquals(HeadsetArtwork.HEADPHONES, resolve("MOMENTUM 4").artwork)
+        assertEquals(HeadsetArtwork.EARBUDS, resolve("ACCENTUM True Wireless").artwork)
+        assertEquals(HeadsetArtwork.EARBUDS, resolve("Sennheiser headphones").artwork)
+    }
+
     private fun resolve(name: String): EarbudAdapter =
         requireNotNull(EarbudAdapterRegistry.resolve(identity(name)))
 

@@ -244,6 +244,9 @@ MOMENTUM TW 5 使用 `sennheiser-momentum-tw-5` 作为卡片 presentation ID，�
   反射在音量栏为 `GONE` 时从 `circulate_headset_detail_original_height` 中扣除
   `circulate_headset_detail_volume_height` 及大字模式额外高度，避免卡片底部留白；切换至其他
   耳机或解绑时恢复原始可见性。
+- 声明内置透明配图（`headset_sennheiser_momentum_tw_5_earbuds` /
+  `headset_sennheiser_momentum_tw_5_case`），用于原生连接弹窗，并在 MiLink 卡片绑定期间将
+  `device_item` 替换为该型号耳机配图（解绑时恢复宿主原图）。
 
 ACCENTUM 与 ACCENTUM True Wireless 不注册专用卡片，使用宿主原生三态界面。
 

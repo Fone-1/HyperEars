@@ -197,6 +197,7 @@
     <string name="none">无</string>
     <string name="none_four_sound_effect_levels">无（音效四档）</string>
     <string name="none_game_mode_supported">无；支持游戏模式</string>
+    <string name="none_spatial_audio_supported">无；支持空间音频</string>
     <string name="not_available_for_this_connection">本次未开放</string>
     <string name="not_confirmed_yet">尚未确认</string>
     <string name="not_connected">未连接</string>
@@ -220,6 +221,7 @@
     <string name="other_qcy_headsets">其他名称符合 QCY / Crossky 规则的耳机</string>
     <string name="other_roseselsa_rose_headsets">其他 ROSESELSA / ROSE 耳机</string>
     <string name="other_sennheiser_headsets">其他 Sennheiser 耳机</string>
+    <string name="other_shokz_headsets">其他 Shokz 耳机</string>
     <string name="other_sony_noise_canceling_products">其他 Sony 降噪产品线</string>
     <string name="other_sony_standard_headsets">其他 Sony 标准耳机</string>
     <string name="other_starring_headsets">其他 StarRing / 籁特易耳耳机</string>
@@ -280,6 +282,7 @@
     <string name="current_choice">已选择</string>
     <string name="send_command">发送%1$s指令</string>
     <string name="sennheiser">Sennheiser / 森海塞尔</string>
+    <string name="shokz">Shokz / 韶音</string>
     <string name="separate_earbuds">分体耳机</string>
     <string name="session_token">会话令牌</string>
     <string name="settings">设置</string>
